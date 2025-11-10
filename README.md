@@ -58,3 +58,12 @@ Para compilar e executar os arquivos em C, você precisará de um compilador C (
     ```bash
     ./exercicio7
     ```
+
+
+
+## 🧑‍💻 Autor
+
+**Erick Rocha Nascimento**  
+🔗 [LinkedIn](https://www.linkedin.com/in/erickrochanascimento) | [GitHub](https://github.com/ErickRochaNascimento)
+
+
