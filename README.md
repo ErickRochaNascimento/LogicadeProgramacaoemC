@@ -36,3 +36,25 @@ ListaAtividade/
 [GitHub - ListaAtividade](https://github.com/ErickeRochaNascimento/ListaAtividade)
 
 ---
+
+## ▶️ Como Compilar e Executar
+
+Para compilar e executar os arquivos em C, você precisará de um compilador C (como o GCC) instalado em seu sistema.
+
+1.  **Clone o repositório:**
+    ```bash
+    git clone https://github.com/ErickRochaNascimento/LogicadeProgramacaoemC.git
+    cd LogicadeProgramacaoemC
+    ```
+2.  **Navegue até a pasta do exercício (ex: IFSC):**
+    ```bash
+    cd IFSC
+    ```
+3.  **Compile o arquivo (ex: exercicio7.c):**
+    ```bash
+    gcc exercicio7.c -o exercicio7
+    ```
+4.  **Execute o programa:**
+    ```bash
+    ./exercicio7
+    ```
